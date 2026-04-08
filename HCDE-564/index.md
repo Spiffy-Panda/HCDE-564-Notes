@@ -10,8 +10,13 @@ Welcome to my course journal for HCDE 564. This site is built with [Quartz](http
 
 - [Three-C Reflections](three-c-reflections/) — Weekly Curiosity / Connections / Creating Value reflections
 - [Class Notes](class-notes/) — Session notes and in-class activities
-- [Reading Artifacts](reading-artifacts/) — Reading responses and annotations
+- [Reading Encoding](reading-encoding/) — Reading responses and annotations
 - [Assignments](assignments/) — Homework and project deliverables
+- [Glossary](glossary/) — Key analytical dimensions with backlinks to all papers
+
+## Resources
+
+- [Course Syllabus](syllabus) — Full HCDE 564 syllabus
 
 ## About This Site
 
