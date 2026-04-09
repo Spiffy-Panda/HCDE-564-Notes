@@ -9,7 +9,7 @@ Responses and annotations for assigned readings in HCDE 564.
 ## Weekly Entries
 
 - [[week-01|Week 01 Reading Encoding]]
-- [[week-02|Week 02 Reading Encoding]]
+- [[week-02|Week 02 LiRA: ... Lit Review Generation]]
 - [[week-03|Week 03 Reading Encoding]]
 - [[week-04|Week 04 Reading Encoding]]
 - [[week-05|Week 05 Reading Encoding]]

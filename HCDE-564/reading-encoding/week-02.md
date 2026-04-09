@@ -1,57 +1,81 @@
 ---
-title: "Week 02 Reading Encoding"
+title: "Week 02 LiRA: ... Lit Review Gen"
 ---
+**Paper Title:** LiRA: A Multi-Agent Framework for Reliable and Readable Literature Review Generation
 
-# Week 02 Reading Encoding
+**Paper Link:** https://arxiv.org/html/2510.05138v4
 
-**Paper Title:**
-**Paper Number:**
+**Paper Number:** 912
 
 ---
 
 ## [[Research Question]]
-What is the goal of this paper? What topics does the paper study?
+#### RQ1
+To what extent are the qualitative Systematic Literature Reviews created by LiRA similar to human-written ones compared to existing literature writing methods when all are given the same set of references?
+#### RQ2
+How well written are the generated articles compared to existing literature writing methods when all are given the same set of references?
+#### RQ3
+How well can LiRA properly use citations from the provided sources to generate qualitative Systematic Literature Reviews compared to other methods?
+#### RQ4
+How well can LiRA be used in real-world settings when using references returned by a scientific document retriever?
+
 
 
 
 ---
 
 ## [[Purpose of the LLM]]
-In which stage of the user research process is the LLM being applied? (e.g., ideation/brainstorming, study design (create interview guides, surveys, protocols), support/conduct usability testing, data analysis, etc.; indicate if multiple apply)
+Write a lit review. 4 agents
+- Outline Drafter 
+- Subsection Writer
+- Reviewer
+- Editor
 
 
 
 ---
 
 ## [[Evaluation Method]]
-How is the performance of LLM evaluated? (e.g., human evaluation such as interviews, surveys; benchmarking such as against other LLMs, against other prompts, against human). Please provide a short description. If the paper does not involve evaluation (e.g., literature review, survey paper), indicate so as well.
+Automated comparison to a human baseline and 3 subject matter experts (SME) that compare preference this the results of the proposed technique, Auto Survey and Human Baseline.
 
-
+Dataset: SciReviewGen
 
 ---
 
 ## [[Metrics]]
-What types of metrics were used to evaluate the performance of LLMs? (e.g., empathetic accuracy, attribute distribution, semantic similarity scores, perceived usefulness, perceived quality, etc.)
+###### Simularity to Human-written
+Similar metrics "ROUGE-L, heading soft recall (hsr), heading entity recall (her), and article entity recall (aer)."
 
+###### Writing quality
+Prometheus 2 LLM for automated 
 
+SME preference in head-to-head comparison with all three. 
+
+###### Citation Quality
+plus for good citation, minus for bad/hallucinated or missing citations 
 
 ---
 
 ## [[Key Takeaway]]
-What did the paper find? Drawing on the findings section of the paper, identify bullet points that specify the key findings.
+ • To the best of our knowledge, we propose the first agentic LLM-based automated literature review writing workflow which emulates the human writing process and integrates the findings of other relevant agentic workflows.
 
--
+• We explore the usage of formally defined guidelines and techniques from relevant similar fields in the agentic workflow, such as the idea of thoroughly analyzing the existing papers before beginning the writing process, establishing a crucial link between theory and application.
+
+• We establish several state-of-the-art baseline results for the automated literature review writing task across multiple settings, comparing between existing systems when using the same LLM type throughout.
+
+
+
 
 ---
 
 ## [[Ethical Issues]]
-Did the paper discuss any ethical issues about applying LLMs in UX research? Specify what types of ethical implications were mentioned (e.g., economic harms, representational harms, misinformation, hate speech, environmental, privacy, etc.) and provide a short description. If there was no mention of ethical issues, put N/A.
+N/A
 
 
 
 ---
 
 ## [[Reflection]]
-Based on the discussions in this paper, what specific changes, if any, would you make to how you use generative AI in your research workflow? Or more generally, how does this paper shape your perspectives of integrating generative AI into UX research practices?
+Could this just be a Claude skill?
 
 
